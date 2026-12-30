@@ -29,7 +29,7 @@
 
 ## About Me
 
-I am a PhD candidate in Statistics focused on applied data science and statistical machine learning.
+I have a PhD in Statistics focused on applied data science and statistical machine learning.
 
 My work combines **Bayesian modeling, experimentation, uncertainty quantification, and applied ML** with the engineering needed to make analyses reproducible and usable.
 
